@@ -1,9 +1,6 @@
 name: Run
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 9 * * 1-5"
-      timezone: "Asia/Shanghai"
+  workflow_dispatch: {}
 jobs:
   run:
     runs-on: ubuntu-latest
